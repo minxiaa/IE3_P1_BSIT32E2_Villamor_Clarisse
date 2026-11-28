@@ -18,6 +18,9 @@ builder.Services.AddScoped<IStudentsRepository, StudentsRepository>();
 
 builder.Services.AddScoped<ICoursesRepository, CoursesRepository>();
 
+builder.Services.AddScoped<ISubjectsRepository, SubjectsRepository>();
+
+
 // Allow hard-wired pages (http://localhost:8000) to call the API regardless of origin.
 
 builder.Services.AddCors(options =>

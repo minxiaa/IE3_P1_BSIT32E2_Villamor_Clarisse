@@ -1,6 +1,4 @@
-﻿using System.Collections.Generic;
-using System;
-using System.ComponentModel.DataAnnotations;
+﻿using System.ComponentModel.DataAnnotations;
 
 namespace IE3_P1.Data
 {
